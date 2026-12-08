@@ -488,6 +488,14 @@
       "kind": "期刊",
       "accent": "rgba(57,102,162,.18)",
       "thumbnail": "assets/thumbnails/CityGrounding.png"
+    },
+    {
+      "title": "面向低空经济政策多跳问答的知识抽取策略",
+      "file": "paper-slides/SG-FKE.html",
+      "description": "天津大学学报(自然科学与工程技术版) 2026, 59(11)；面向低空经济政策多跳问答提出子问题引导的细粒度知识抽取策略 SG-FKE，查询重写拆分子问题并引导抽取三元组，上下文压缩至约 5%～15%，HotpotQA 上 F1 62.6%（ChatGLM-9B）。",
+      "kind": "期刊",
+      "accent": "rgba(57,102,162,.18)",
+      "thumbnail": "assets/thumbnails/SG-FKE.png"
     }
   ]
 }

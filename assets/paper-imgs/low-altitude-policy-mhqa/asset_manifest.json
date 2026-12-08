@@ -1,0 +1,368 @@
+{
+  "schema_version": 1,
+  "paper_id": "low-altitude-policy-mhqa",
+  "pdf": {
+    "path": "pdf-papers/XMU@IUSC/面向低空经济政策多跳问答的知识抽取策略.pdf",
+    "sha256": "5ec56368250b31cc37d93e56d339ce81693d5e75cf587f851f9f7cdda0402c6d",
+    "pages": 11
+  },
+  "inventory": {
+    "reviewed": true,
+    "note": "逐页检查11页：正文含图1-图6、表1-表3，均登记并核验；表1 已重新裁切去掉图注残留并复核；第9-11页为结语与参考文献，无图表",
+    "pdf_sha256": "5ec56368250b31cc37d93e56d339ce81693d5e75cf587f851f9f7cdda0402c6d",
+    "asset_fingerprint": "c131901dc7e7463ae96c3a32f956eb6226e57457030b408ae5899b5b78911be8"
+  },
+  "assets": [
+    {
+      "id": "figure-1-p004",
+      "kind": "figure",
+      "number": "1",
+      "page": 4,
+      "caption": "图1 子问题引导的细粒度知识抽取策略流程 \nFig.1 Workflow of SG-FKE",
+      "caption_bbox": [
+        208.77000427246094,
+        379.61968994140625,
+        388.77001953125,
+        401.9183044433594
+      ],
+      "bbox": [
+        125.0,
+        176.0,
+        470.0,
+        373.0
+      ],
+      "file": "figure-1-p004.png",
+      "status": "verified",
+      "method": "manual-bbox",
+      "reason": "已对照第4页：流程图完整，含子问题引导与细粒度知识抽取两栏标注，上下无正文污染",
+      "dpi": 300,
+      "sha256": "989675a8fd7ab1e895d440a0d614eb2e2c7b1a8aba787a70b98bf344f60828f5",
+      "width": 1439,
+      "height": 822,
+      "review": {
+        "note": "已对照第4页：流程图完整，含子问题引导与细粒度知识抽取两栏标注，上下无正文污染",
+        "sha256": "989675a8fd7ab1e895d440a0d614eb2e2c7b1a8aba787a70b98bf344f60828f5",
+        "pdf_sha256": "5ec56368250b31cc37d93e56d339ce81693d5e75cf587f851f9f7cdda0402c6d",
+        "page": 4,
+        "bbox": [
+          125.0,
+          176.0,
+          470.0,
+          373.0
+        ]
+      }
+    },
+    {
+      "id": "figure-2-p004",
+      "kind": "figure",
+      "number": "2",
+      "page": 4,
+      "caption": "图2 查询重写提示词 \nFig.2 Prompt for query rewriting",
+      "caption_bbox": [
+        230.43032836914062,
+        747.0596923828125,
+        367.0755615234375,
+        769.0493774414062
+      ],
+      "bbox": [
+        129.0,
+        597.5,
+        467.0,
+        738.0
+      ],
+      "file": "figure-2-p004.png",
+      "status": "verified",
+      "method": "manual-bbox",
+      "reason": "已对照第4页：查询重写提示词气泡、人物与机器人图标完整，上方无正文残留",
+      "dpi": 300,
+      "sha256": "a308e2568b7bcc6aaf970e3ced4c39f948250734bf89aaa8bf9b1c66b57ebf9b",
+      "width": 1409,
+      "height": 586,
+      "review": {
+        "note": "已对照第4页：查询重写提示词气泡、人物与机器人图标完整，上方无正文残留",
+        "sha256": "a308e2568b7bcc6aaf970e3ced4c39f948250734bf89aaa8bf9b1c66b57ebf9b",
+        "pdf_sha256": "5ec56368250b31cc37d93e56d339ce81693d5e75cf587f851f9f7cdda0402c6d",
+        "page": 4,
+        "bbox": [
+          129.0,
+          597.5,
+          467.0,
+          738.0
+        ]
+      }
+    },
+    {
+      "id": "figure-3-p005",
+      "kind": "figure",
+      "number": "3",
+      "page": 5,
+      "caption": "图3 三元组抽取提示词 \nFig.3 Prompt for triple extraction",
+      "caption_bbox": [
+        229.6500244140625,
+        402.5096740722656,
+        367.8333740234375,
+        424.4993896484375
+      ],
+      "bbox": [
+        128.0,
+        266.5,
+        467.0,
+        396.0
+      ],
+      "file": "figure-3-p005.png",
+      "status": "verified",
+      "method": "manual-bbox",
+      "reason": "已对照第5页：三元组抽取提示词气泡、人物与机器人图标完整，上方无正文残留",
+      "dpi": 300,
+      "sha256": "37d5f156032c1ede2aeb31dd0173557adfe406cfed243244a66bce50da0a9acf",
+      "width": 1413,
+      "height": 540,
+      "review": {
+        "note": "已对照第5页：三元组抽取提示词气泡、人物与机器人图标完整，上方无正文残留",
+        "sha256": "37d5f156032c1ede2aeb31dd0173557adfe406cfed243244a66bce50da0a9acf",
+        "pdf_sha256": "5ec56368250b31cc37d93e56d339ce81693d5e75cf587f851f9f7cdda0402c6d",
+        "page": 5,
+        "bbox": [
+          128.0,
+          266.5,
+          467.0,
+          396.0
+        ]
+      }
+    },
+    {
+      "id": "table-1-p006",
+      "kind": "table",
+      "number": "1",
+      "page": 6,
+      "caption": "表1 实验结果 \nTab.1 Experimental results",
+      "caption_bbox": [
+        241.88998413085938,
+        554.3396606445312,
+        355.5987854003906,
+        574.3197021484375
+      ],
+      "bbox": [
+        42.0,
+        574.2,
+        555.0,
+        728.0
+      ],
+      "file": "table-1-p006.png",
+      "status": "verified",
+      "method": "manual-bbox",
+      "reason": "已对照第6页：按 bbox 重新裁切去掉图注残留，表头两级栏目、两款模型全部行列与外框完整，无图注与下方正文",
+      "dpi": 300,
+      "sha256": "2689913f05ed731f0d08468c39014d4b25bf9b171b107797565e6d43c36d5819",
+      "width": 2138,
+      "height": 642,
+      "review": {
+        "note": "已对照第6页：按 bbox 重新裁切去掉图注残留，表头两级栏目、两款模型全部行列与外框完整，无图注与下方正文",
+        "sha256": "2689913f05ed731f0d08468c39014d4b25bf9b171b107797565e6d43c36d5819",
+        "pdf_sha256": "5ec56368250b31cc37d93e56d339ce81693d5e75cf587f851f9f7cdda0402c6d",
+        "page": 6,
+        "bbox": [
+          42.0,
+          574.2,
+          555.0,
+          728.0
+        ]
+      }
+    },
+    {
+      "id": "figure-4-p007",
+      "kind": "figure",
+      "number": "4",
+      "page": 7,
+      "caption": "图4 原始上下文与SG-FKE上下文长度对比 \nFig.4\n Comparison of original context and SG-FKE ex-\ntracted context lengths",
+      "caption_bbox": [
+        58.52906799316406,
+        373.0376892089844,
+        282.9566955566406,
+        407.0093688964844
+      ],
+      "bbox": [
+        55.0,
+        252.0,
+        265.0,
+        372.0
+      ],
+      "file": "figure-4-p007.png",
+      "status": "verified",
+      "method": "manual-bbox",
+      "reason": "已对照第7页：坐标轴、图例、四组柱及数值标注、横轴数据集名完整",
+      "dpi": 400,
+      "sha256": "3841785a5c3f73e03993c5be8204a54dde83e2cee4a9011a6dd780d5f5edb088",
+      "width": 1168,
+      "height": 667,
+      "review": {
+        "note": "已对照第7页：坐标轴、图例、四组柱及数值标注、横轴数据集名完整",
+        "sha256": "3841785a5c3f73e03993c5be8204a54dde83e2cee4a9011a6dd780d5f5edb088",
+        "pdf_sha256": "5ec56368250b31cc37d93e56d339ce81693d5e75cf587f851f9f7cdda0402c6d",
+        "page": 7,
+        "bbox": [
+          55.0,
+          252.0,
+          265.0,
+          372.0
+        ]
+      }
+    },
+    {
+      "id": "figure-5-p007",
+      "kind": "figure",
+      "number": "5",
+      "page": 7,
+      "caption": "图5 低空经济政策问答示例 \nFig.5 Example of a low-altitude economy policy question answering",
+      "caption_bbox": [
+        165.21002197265625,
+        621.5097045898438,
+        432.3147888183594,
+        643.8388671875
+      ],
+      "bbox": [
+        80.0,
+        407.5,
+        515.5,
+        612.0
+      ],
+      "file": "figure-5-p007.png",
+      "status": "verified",
+      "method": "manual-bbox",
+      "reason": "已对照第7页：深圳低空物流问答示例，查询重写、三元组抽取、生成回答三栏气泡完整",
+      "dpi": 300,
+      "sha256": "769ac066e72fff191ddac614f3ad63aa35b43da8a0e247c9842dce7d05272dbb",
+      "width": 1815,
+      "height": 853,
+      "review": {
+        "note": "已对照第7页：深圳低空物流问答示例，查询重写、三元组抽取、生成回答三栏气泡完整",
+        "sha256": "769ac066e72fff191ddac614f3ad63aa35b43da8a0e247c9842dce7d05272dbb",
+        "pdf_sha256": "5ec56368250b31cc37d93e56d339ce81693d5e75cf587f851f9f7cdda0402c6d",
+        "page": 7,
+        "bbox": [
+          80.0,
+          407.5,
+          515.5,
+          612.0
+        ]
+      }
+    },
+    {
+      "id": "figure-6-p008",
+      "kind": "figure",
+      "number": "6",
+      "page": 8,
+      "caption": "图6 低空经济政策时效性条款问答示例 \nFig.6 Example of question answering on time-sensitive clauses in low-altitude economy policy",
+      "caption_bbox": [
+        115.86032104492188,
+        319.88970947265625,
+        481.6861267089844,
+        342.1883239746094
+      ],
+      "bbox": [
+        90.40998840332031,
+        97.5780029296875,
+        504.89501953125,
+        313.083984375
+      ],
+      "file": "figure-6-p008.png",
+      "status": "verified",
+      "method": "caption-region",
+      "reason": "已对照第8页：雄安新区时效性条款示例，四栏气泡及箭头完整，上方无正文残留",
+      "dpi": 200,
+      "sha256": "eaa0846a349eb01b4021cfae5cc9c3441e320c7899731ab713a31b2b814a0d7a",
+      "width": 1152,
+      "height": 599,
+      "review": {
+        "note": "已对照第8页：雄安新区时效性条款示例，四栏气泡及箭头完整，上方无正文残留",
+        "sha256": "eaa0846a349eb01b4021cfae5cc9c3441e320c7899731ab713a31b2b814a0d7a",
+        "pdf_sha256": "5ec56368250b31cc37d93e56d339ce81693d5e75cf587f851f9f7cdda0402c6d",
+        "page": 8,
+        "bbox": [
+          90.40998840332031,
+          97.5780029296875,
+          504.89501953125,
+          313.083984375
+        ]
+      }
+    },
+    {
+      "id": "table-2-p008",
+      "kind": "table",
+      "number": "2",
+      "page": 8,
+      "caption": "表2 去除子问题引导实验结果 \nTab.2 Experimental results without subquestion guidance",
+      "caption_bbox": [
+        183.54031372070312,
+        392.8197021484375,
+        414.01873779296875,
+        414.80938720703125
+      ],
+      "bbox": [
+        49.5,
+        415.4,
+        529.0,
+        539.0
+      ],
+      "file": "table-2-p008.png",
+      "status": "verified",
+      "method": "manual-bbox",
+      "reason": "已对照第8页：按 bbox 补提，表头两级栏目、全部行列与外框完整，顶部无图注残留",
+      "dpi": 300,
+      "sha256": "36cf46fb7f28fdf1899b3dd3e0189aa1b736ca616e96c428bd1d14c0865bcdd0",
+      "width": 1999,
+      "height": 516,
+      "review": {
+        "note": "已对照第8页：按 bbox 补提，表头两级栏目、全部行列与外框完整，顶部无图注残留",
+        "sha256": "36cf46fb7f28fdf1899b3dd3e0189aa1b736ca616e96c428bd1d14c0865bcdd0",
+        "pdf_sha256": "5ec56368250b31cc37d93e56d339ce81693d5e75cf587f851f9f7cdda0402c6d",
+        "page": 8,
+        "bbox": [
+          49.5,
+          415.4,
+          529.0,
+          539.0
+        ]
+      }
+    },
+    {
+      "id": "table-3-p008",
+      "kind": "table",
+      "number": "3",
+      "page": 8,
+      "caption": "表3 去除三元组抽取实验结果 \nTab.3 Experimental results without triple extraction",
+      "caption_bbox": [
+        193.80032348632812,
+        549.6296997070312,
+        403.687744140625,
+        571.619384765625
+      ],
+      "bbox": [
+        44.0,
+        572.4,
+        551.0,
+        707.0
+      ],
+      "file": "table-3-p008.png",
+      "status": "verified",
+      "method": "manual-bbox",
+      "reason": "已对照第8页：表头两级栏目、全部行列与外框完整，无下方正文",
+      "dpi": 300,
+      "sha256": "120d005adee9a53ba293fb449bd535613ca6bcf08d6a4d29908ca9f896c2c430",
+      "width": 2113,
+      "height": 561,
+      "review": {
+        "note": "已对照第8页：表头两级栏目、全部行列与外框完整，无下方正文",
+        "sha256": "120d005adee9a53ba293fb449bd535613ca6bcf08d6a4d29908ca9f896c2c430",
+        "pdf_sha256": "5ec56368250b31cc37d93e56d339ce81693d5e75cf587f851f9f7cdda0402c6d",
+        "page": 8,
+        "bbox": [
+          44.0,
+          572.4,
+          551.0,
+          707.0
+        ]
+      }
+    }
+  ]
+}
