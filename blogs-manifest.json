@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-11-03T05:29:12.235225+00:00",
+  "generatedAt": "2026-12-09T06:46:37.472044+00:00",
   "blogs": [
+    {
+      "title": "面向低空经济政策多跳问答的知识抽取策略",
+      "file": "paper-blogs/SG-FKE.md",
+      "category": "多跳问答",
+      "date": "2026-12-08",
+      "source_url": "https://doi.org/10.11784/tdxbz202507029",
+      "thumbnail": "assets/paper-imgs/low-altitude-policy-mhqa/figure-1-p004.png"
+    },
+    {
+      "title": "Dialogue Director: Bridging the Gap in Dialogue Visualization for Multimodal Storytelling",
+      "file": "paper-blogs/Dialogue-Director.md",
+      "category": "多模态叙事与分镜生成",
+      "date": "2026-11-05",
+      "source_url": "https://doi.org/10.1109/ICME59968.2025.11210229",
+      "thumbnail": "assets/paper-imgs/Dialogue-Director/figure-1-p001.png"
+    },
     {
       "title": "葡萄成熟度与采摘点同步检测方法",
       "file": "paper-blogs/GrapickNet.md",

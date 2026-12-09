@@ -1,0 +1,1329 @@
+{
+  "schema_version": 1,
+  "paper_id": "PI-TPOD",
+  "pdf": {
+    "path": "pdf-papers/XMU@IUSC/Physics-informed transformation proper orthogonal decomposition for hypersonic oblique detonation wave flow fields with moving discontinuities.pdf",
+    "sha256": "3b6ad57ac4a445694d863be182e1d9138e0871e720d863ac21ef5dc40eb2690e",
+    "pages": 25
+  },
+  "inventory": {
+    "reviewed": true,
+    "note": "逐页核对25页：正文 Fig 1-24 与 Table 1-9 共33项图表全部登记并核验；第1、2、7、8、25页无图表；figure-24-p023 经原页核实为正文引用误检已排除；无未解决漏项",
+    "pdf_sha256": "3b6ad57ac4a445694d863be182e1d9138e0871e720d863ac21ef5dc40eb2690e",
+    "asset_fingerprint": "146dd511ab9d360a6b5264ee2fcc8598714176bb3454d445ccec0f34a817f00e"
+  },
+  "assets": [
+    {
+      "id": "figure-1-p003",
+      "kind": "figure",
+      "number": "1",
+      "page": 3,
+      "caption": "Fig. 1. Schematic of the oblique detonation engine (ODE).",
+      "caption_bbox": [
+        67.47599792480469,
+        152.2591094970703,
+        258.78656005859375,
+        166.37615966796875
+      ],
+      "bbox": [
+        36.0,
+        46.0,
+        294.0,
+        168.0
+      ],
+      "file": "figure-1-p003.png",
+      "status": "verified",
+      "method": "manual-bbox",
+      "reason": "重提后对照第3页：ODE 示意图进气道/燃烧室/喷管、Body、Cowl、ODW 标注与红虚线框完整，含图注",
+      "dpi": 200,
+      "sha256": "5ae39faa3a173ff522d71fcc6ab93d6b914abb74f965329f6f54f9f95cc8ceca",
+      "width": 717,
+      "height": 340,
+      "review": {
+        "note": "重提后对照第3页：ODE 示意图进气道/燃烧室/喷管、Body、Cowl、ODW 标注与红虚线框完整，含图注",
+        "sha256": "5ae39faa3a173ff522d71fcc6ab93d6b914abb74f965329f6f54f9f95cc8ceca",
+        "pdf_sha256": "3b6ad57ac4a445694d863be182e1d9138e0871e720d863ac21ef5dc40eb2690e",
+        "page": 3,
+        "bbox": [
+          36.0,
+          46.0,
+          294.0,
+          168.0
+        ]
+      }
+    },
+    {
+      "id": "figure-2-p003",
+      "kind": "figure",
+      "number": "2",
+      "page": 3,
+      "caption": "Fig. 2. Schematic of the oblique detonation computational domain.",
+      "caption_bbox": [
+        53.027000427246094,
+        292.205078125,
+        273.2341003417969,
+        306.3221435546875
+      ],
+      "bbox": [
+        36.0,
+        168.0,
+        294.0,
+        308.0
+      ],
+      "file": "figure-2-p003.png",
+      "status": "verified",
+      "method": "manual-bbox",
+      "reason": "重提后对照第3页：计算域示意图 OSW/ODW/slip line/Wedge、β 与 θ 角、x-y 坐标轴完整，含图注",
+      "dpi": 200,
+      "sha256": "22a4d56a555644619fa544abc38e68f10b6ddabe02d2f39b74b0bb36497f9cf7",
+      "width": 717,
+      "height": 390,
+      "review": {
+        "note": "重提后对照第3页：计算域示意图 OSW/ODW/slip line/Wedge、β 与 θ 角、x-y 坐标轴完整，含图注",
+        "sha256": "22a4d56a555644619fa544abc38e68f10b6ddabe02d2f39b74b0bb36497f9cf7",
+        "pdf_sha256": "3b6ad57ac4a445694d863be182e1d9138e0871e720d863ac21ef5dc40eb2690e",
+        "page": 3,
+        "bbox": [
+          36.0,
+          168.0,
+          294.0,
+          308.0
+        ]
+      }
+    },
+    {
+      "id": "table-1-p003",
+      "kind": "table",
+      "number": "1",
+      "page": 3,
+      "caption": "Table 1\nGrid setup used for the grid independence study.\n Mesh\nMesh 1\nMesh 2\nMesh 3\nMesh 4 \n Horizontal direction (𝑁𝑥)\n400\n600\n800\n1200\n \n Vertical direction (𝑁𝑦)\n200\n300\n400\n600\n \n Total number of cells\n80 000\n180 000\n320 000\n720 000 \n First layer height (𝛥𝑦𝑤𝑎𝑙𝑙)\n20 μm\n15 μm\n10 μm\n5 μm\n \n Growth rate (normal direction)\n1.17",
+      "caption_bbox": [
+        306.60400390625,
+        49.36408615112305,
+        556.4725952148438,
+        130.1441650390625
+      ],
+      "bbox": [
+        300.0,
+        44.0,
+        566.0,
+        136.0
+      ],
+      "file": "table-1-p003.png",
+      "status": "verified",
+      "method": "manual-bbox",
+      "reason": "已对照第3页：Table 1 图注、表头 Mesh 1-4 与全部5行（Nx、Ny、总网格数、首层高度、增长率）完整，底横线齐全，无相邻正文污染",
+      "dpi": 200,
+      "sha256": "d3d2e1b59c984a5e29490ac1c8def8733985e5917be5e63800f8dfc99771a468",
+      "width": 740,
+      "height": 256,
+      "review": {
+        "note": "已对照第3页：Table 1 图注、表头 Mesh 1-4 与全部5行（Nx、Ny、总网格数、首层高度、增长率）完整，底横线齐全，无相邻正文污染",
+        "sha256": "d3d2e1b59c984a5e29490ac1c8def8733985e5917be5e63800f8dfc99771a468",
+        "pdf_sha256": "3b6ad57ac4a445694d863be182e1d9138e0871e720d863ac21ef5dc40eb2690e",
+        "page": 3,
+        "bbox": [
+          300.0,
+          44.0,
+          566.0,
+          136.0
+        ]
+      }
+    },
+    {
+      "id": "figure-3-p004",
+      "kind": "figure",
+      "number": "3",
+      "page": 4,
+      "caption": "Fig. 3. Pressure contours with different grid resolutions.",
+      "caption_bbox": [
+        71.0459976196289,
+        180.0921173095703,
+        255.21543884277344,
+        194.20916748046875
+      ],
+      "bbox": [
+        39.397003173828125,
+        50.456993103027344,
+        287.0360107421875,
+        179.3889923095703
+      ],
+      "file": "figure-3-p004.png",
+      "status": "verified",
+      "method": "caption-region",
+      "reason": "已对照第4页：Mesh 1-4 四个压力云图子图、坐标轴、色标与特征点标注完整，无裁切",
+      "dpi": 200,
+      "sha256": "2ec603551fcd3723387d293e84705f3ea5ea434db01fc3a5dfe13c1c2e7e0be7",
+      "width": 689,
+      "height": 359,
+      "review": {
+        "note": "已对照第4页：Mesh 1-4 四个压力云图子图、坐标轴、色标与特征点标注完整，无裁切",
+        "sha256": "2ec603551fcd3723387d293e84705f3ea5ea434db01fc3a5dfe13c1c2e7e0be7",
+        "pdf_sha256": "3b6ad57ac4a445694d863be182e1d9138e0871e720d863ac21ef5dc40eb2690e",
+        "page": 4,
+        "bbox": [
+          39.397003173828125,
+          50.456993103027344,
+          287.0360107421875,
+          179.3889923095703
+        ]
+      }
+    },
+    {
+      "id": "figure-4-p004",
+      "kind": "figure",
+      "number": "4",
+      "page": 4,
+      "caption": "Fig. 4. Pressure distribution along the vertical direction at the outlet cross-\nsection 𝑥= 0.04 m.",
+      "caption_bbox": [
+        37.58700180053711,
+        383.4820861816406,
+        288.6746520996094,
+        407.1641540527344
+      ],
+      "bbox": [
+        36.0,
+        196.0,
+        294.0,
+        409.0
+      ],
+      "file": "figure-4-p004.png",
+      "status": "verified",
+      "method": "manual-bbox",
+      "reason": "重提后对照第4页：出口压力分布曲线、Mesh 1-4 图例、Pressure(Pa) 与 y(m) 轴刻度完整，含图注",
+      "dpi": 200,
+      "sha256": "bc20605b662484ca5a854ba22db963a89dcace985991ec6d9ae9d101af48992b",
+      "width": 717,
+      "height": 593,
+      "review": {
+        "note": "重提后对照第4页：出口压力分布曲线、Mesh 1-4 图例、Pressure(Pa) 与 y(m) 轴刻度完整，含图注",
+        "sha256": "bc20605b662484ca5a854ba22db963a89dcace985991ec6d9ae9d101af48992b",
+        "pdf_sha256": "3b6ad57ac4a445694d863be182e1d9138e0871e720d863ac21ef5dc40eb2690e",
+        "page": 4,
+        "bbox": [
+          36.0,
+          196.0,
+          294.0,
+          409.0
+        ]
+      }
+    },
+    {
+      "id": "table-2-p005",
+      "kind": "table",
+      "number": "2",
+      "page": 5,
+      "caption": "Table 2\nComparison of characteristic point locations for the grid independence study.\n Evaluation quantity\nMesh 1\nMesh 2\nMesh 3\nMesh 4\n \n Triple-point position (mm)\n(10.500, 1.676)\n(10.417, 1.425)\n(10.763, 1.391)\n(10.909, 1.380)  \n 𝐸TP (%)\n4.591\n4.493\n1.331\n0.000\n \n ODW exit position (mm)\n(40.000, 17.272)\n(40.000, 17.176)\n(40.000, 17.229)\n(40.000, 17.178) \n 𝐸out (%)\n0.216\n0.005\n0.117\n0.000",
+      "caption_bbox": [
+        89.59700012207031,
+        49.36408615112305,
+        504.46356201171875,
+        121.57617950439453
+      ],
+      "bbox": [
+        85.0,
+        44.0,
+        510.0,
+        127.0
+      ],
+      "file": "table-2-p005.png",
+      "status": "verified",
+      "method": "manual-bbox",
+      "reason": "已对照第5页：Table 2 图注、表头与4行数据（三波点位置、E_TP、ODW出口位置、E_out）完整，无相邻正文污染",
+      "dpi": 200,
+      "sha256": "d0a253988c440b372875a48b3d5527d72a081393540433969e8fbb51d6cdd5d2",
+      "width": 1181,
+      "height": 231,
+      "review": {
+        "note": "已对照第5页：Table 2 图注、表头与4行数据（三波点位置、E_TP、ODW出口位置、E_out）完整，无相邻正文污染",
+        "sha256": "d0a253988c440b372875a48b3d5527d72a081393540433969e8fbb51d6cdd5d2",
+        "pdf_sha256": "3b6ad57ac4a445694d863be182e1d9138e0871e720d863ac21ef5dc40eb2690e",
+        "page": 5,
+        "bbox": [
+          85.0,
+          44.0,
+          510.0,
+          127.0
+        ]
+      }
+    },
+    {
+      "id": "table-3-p005",
+      "kind": "table",
+      "number": "3",
+      "page": 5,
+      "caption": "Table 3\nSampling ranges of the design variables used in the Sobol sequence.\n Parameter\nLower bound\nUpper bound \n Ma∞\n6\n12\n \n 𝜃\n20◦\n40◦\n \n ER\n0.6\n1.4",
+      "caption_bbox": [
+        37.58700180053711,
+        132.1920928955078,
+        287.45556640625,
+        195.83612060546875
+      ],
+      "bbox": [
+        33.0,
+        128.0,
+        292.0,
+        200.0
+      ],
+      "file": "table-3-p005.png",
+      "status": "verified",
+      "method": "manual-bbox",
+      "reason": "重提后对照第5页：Table 3 图注、表头与 Ma∞/θ/ER 三行上下界完整，无相邻正文污染",
+      "dpi": 200,
+      "sha256": "979811def371da349e8c1aedd9fef95b21425c398d00e7b9a7bf9995f56c090d",
+      "width": 721,
+      "height": 201,
+      "review": {
+        "note": "重提后对照第5页：Table 3 图注、表头与 Ma∞/θ/ER 三行上下界完整，无相邻正文污染",
+        "sha256": "979811def371da349e8c1aedd9fef95b21425c398d00e7b9a7bf9995f56c090d",
+        "pdf_sha256": "3b6ad57ac4a445694d863be182e1d9138e0871e720d863ac21ef5dc40eb2690e",
+        "page": 5,
+        "bbox": [
+          33.0,
+          128.0,
+          292.0,
+          200.0
+        ]
+      }
+    },
+    {
+      "id": "figure-5-p005",
+      "kind": "figure",
+      "number": "5",
+      "page": 5,
+      "caption": "Fig. 5. Pressure contour at Ma∞= 8, 𝜃= 23.9◦, and ER = 0.7.",
+      "caption_bbox": [
+        63.48699951171875,
+        317.9790954589844,
+        262.7734680175781,
+        332.2015380859375
+      ],
+      "bbox": [
+        56.39128112792969,
+        207.86143493652344,
+        269.9732666015625,
+        317.8164367675781
+      ],
+      "file": "figure-5-p005.png",
+      "status": "verified",
+      "method": "caption-region",
+      "reason": "已对照第5页：压力云图绘图区、坐标轴与色标完整，无裁切与正文污染",
+      "dpi": 200,
+      "sha256": "9486213404d3bbf523251c7bd73d6ff978efa700f0683322b2f3a3a3855553be",
+      "width": 594,
+      "height": 306,
+      "review": {
+        "note": "已对照第5页：压力云图绘图区、坐标轴与色标完整，无裁切与正文污染",
+        "sha256": "9486213404d3bbf523251c7bd73d6ff978efa700f0683322b2f3a3a3855553be",
+        "pdf_sha256": "3b6ad57ac4a445694d863be182e1d9138e0871e720d863ac21ef5dc40eb2690e",
+        "page": 5,
+        "bbox": [
+          56.39128112792969,
+          207.86143493652344,
+          269.9732666015625,
+          317.8164367675781
+        ]
+      }
+    },
+    {
+      "id": "figure-6-p006",
+      "kind": "figure",
+      "number": "6",
+      "page": 6,
+      "caption": "Fig. 6. Workflow of the PiTPOD-BPNN framework for non-intrusive rapid prediction of oblique detonation flow fields.",
+      "caption_bbox": [
+        104.5250015258789,
+        350.28607177734375,
+        490.7491149902344,
+        364.40313720703125
+      ],
+      "bbox": [
+        33.4379997253418,
+        50.510009765625,
+        561.8380126953125,
+        349.5480041503906
+      ],
+      "file": "figure-6-p006.png",
+      "status": "verified",
+      "method": "caption-region",
+      "reason": "已对照第6页：框架流程图 OFFLINE/ONLINE 两阶段、双段混合映射与 BPNN 训练全部模块箭头文字完整，无裁切",
+      "dpi": 200,
+      "sha256": "66b197967c557d1b3feca31b005a81bd481cedf34fd44eac01c0e45a10330fb5",
+      "width": 1469,
+      "height": 831,
+      "review": {
+        "note": "已对照第6页：框架流程图 OFFLINE/ONLINE 两阶段、双段混合映射与 BPNN 训练全部模块箭头文字完整，无裁切",
+        "sha256": "66b197967c557d1b3feca31b005a81bd481cedf34fd44eac01c0e45a10330fb5",
+        "pdf_sha256": "3b6ad57ac4a445694d863be182e1d9138e0871e720d863ac21ef5dc40eb2690e",
+        "page": 6,
+        "bbox": [
+          33.4379997253418,
+          50.510009765625,
+          561.8380126953125,
+          349.5480041503906
+        ]
+      }
+    },
+    {
+      "id": "figure-7-p009",
+      "kind": "figure",
+      "number": "7",
+      "page": 9,
+      "caption": "Fig. 7. Distribution of the Sobol training samples and the FCM-selected \ntest conditions for the one-dimensional shock-tube problem in the parameter \nspace (𝑝𝐿, 𝑝𝑅). The pentagram markers denote the cluster centers used as test \nconditions.",
+      "caption_bbox": [
+        37.58700180053711,
+        216.38307189941406,
+        291.9885559082031,
+        258.0500793457031
+      ],
+      "bbox": [
+        36.0,
+        52.6,
+        294.0,
+        260.0
+      ],
+      "file": "figure-7-p009.png",
+      "status": "verified",
+      "method": "manual-bbox",
+      "reason": "重提后对照第9页：p_L/p_R 轴刻度、三簇散点与三个星标记参数标注、图注完整",
+      "dpi": 200,
+      "sha256": "3353273de3447e703e4965dc75c5a43281d8ea83e3cad3250a9740551c137c52",
+      "width": 717,
+      "height": 577,
+      "review": {
+        "note": "重提后对照第9页：p_L/p_R 轴刻度、三簇散点与三个星标记参数标注、图注完整",
+        "sha256": "3353273de3447e703e4965dc75c5a43281d8ea83e3cad3250a9740551c137c52",
+        "pdf_sha256": "3b6ad57ac4a445694d863be182e1d9138e0871e720d863ac21ef5dc40eb2690e",
+        "page": 9,
+        "bbox": [
+          36.0,
+          52.6,
+          294.0,
+          260.0
+        ]
+      }
+    },
+    {
+      "id": "figure-8-p009",
+      "kind": "figure",
+      "number": "8",
+      "page": 9,
+      "caption": "Fig. 8. Comparison of raw and aligned pressure profiles for the one-\ndimensional shock-tube problem: (a) raw pressure profiles; (b) aligned pressure \nprofiles. The red curve denotes the ensemble-averaged pressure profile.",
+      "caption_bbox": [
+        306.60400390625,
+        312.25909423828125,
+        561.0055541992188,
+        345.504150390625
+      ],
+      "bbox": [
+        305.0,
+        52.5,
+        563.0,
+        348.0
+      ],
+      "file": "figure-8-p009.png",
+      "status": "verified",
+      "method": "manual-bbox",
+      "reason": "重提后对照第9页：(a)(b) 子图、红色系综平均曲线、Pressure(Pa)/x 轴与子图标题、图注完整",
+      "dpi": 200,
+      "sha256": "c1c098357dd12ec8e2061d57d2a482008f4bf6e73af02a2a04c1feca7764203c",
+      "width": 717,
+      "height": 822,
+      "review": {
+        "note": "重提后对照第9页：(a)(b) 子图、红色系综平均曲线、Pressure(Pa)/x 轴与子图标题、图注完整",
+        "sha256": "c1c098357dd12ec8e2061d57d2a482008f4bf6e73af02a2a04c1feca7764203c",
+        "pdf_sha256": "3b6ad57ac4a445694d863be182e1d9138e0871e720d863ac21ef5dc40eb2690e",
+        "page": 9,
+        "bbox": [
+          305.0,
+          52.5,
+          563.0,
+          348.0
+        ]
+      }
+    },
+    {
+      "id": "figure-9-p009",
+      "kind": "figure",
+      "number": "9",
+      "page": 9,
+      "caption": "Fig. 9. Comparison of POD modal energy distributions for the one-\ndimensional shock-tube problem before and after alignment. The modal energy \nratios are plotted on a logarithmic scale, and the cumulative energy fractions \nare shown on the right vertical axis.",
+      "caption_bbox": [
+        306.60400390625,
+        515.342041015625,
+        561.0055541992188,
+        558.151123046875
+      ],
+      "bbox": [
+        305.0,
+        357.3,
+        563.0,
+        560.0
+      ],
+      "file": "figure-9-p009.png",
+      "status": "verified",
+      "method": "manual-bbox",
+      "reason": "重提后对照第9页：双纵轴（能量比/累计能量）、四条曲线图例、POD mode index 横轴与图注完整",
+      "dpi": 200,
+      "sha256": "ee4691d937c144f14e6e72f117dda77a4ece4251c4fbebe8ccaab4d24afc5fca",
+      "width": 717,
+      "height": 564,
+      "review": {
+        "note": "重提后对照第9页：双纵轴（能量比/累计能量）、四条曲线图例、POD mode index 横轴与图注完整",
+        "sha256": "ee4691d937c144f14e6e72f117dda77a4ece4251c4fbebe8ccaab4d24afc5fca",
+        "pdf_sha256": "3b6ad57ac4a445694d863be182e1d9138e0871e720d863ac21ef5dc40eb2690e",
+        "page": 9,
+        "bbox": [
+          305.0,
+          357.3,
+          563.0,
+          560.0
+        ]
+      }
+    },
+    {
+      "id": "table-4-p010",
+      "kind": "table",
+      "number": "4",
+      "page": 10,
+      "caption": "Table 4\nQuantitative prediction errors for the shock-tube test cases.\n Model\nCase ID\nMAE\n𝑅2-score\nRelative 𝐿2 error\n𝐸pos (%)",
+      "caption_bbox": [
+        306.60400390625,
+        49.36408615112305,
+        556.4725952148438,
+        95.80316925048828
+      ],
+      "bbox": [
+        305.0,
+        47.0,
+        563.0,
+        146.2
+      ],
+      "file": "table-4-p010.png",
+      "status": "verified",
+      "method": "manual-bbox",
+      "reason": "重提后对照第10页：Table 4 图注、表头与 POD/PiTPOD 各3工况全部数值行完整",
+      "dpi": 200,
+      "sha256": "914823050d8833afb4df75878d0f5280ea31e04cac138a29c2d9fe77776c9586",
+      "width": 717,
+      "height": 277,
+      "review": {
+        "note": "重提后对照第10页：Table 4 图注、表头与 POD/PiTPOD 各3工况全部数值行完整",
+        "sha256": "914823050d8833afb4df75878d0f5280ea31e04cac138a29c2d9fe77776c9586",
+        "pdf_sha256": "3b6ad57ac4a445694d863be182e1d9138e0871e720d863ac21ef5dc40eb2690e",
+        "page": 10,
+        "bbox": [
+          305.0,
+          47.0,
+          563.0,
+          146.2
+        ]
+      }
+    },
+    {
+      "id": "figure-10-p011",
+      "kind": "figure",
+      "number": "10",
+      "page": 11,
+      "caption": "Fig. 10. Pressure predictions and absolute errors for the shock-tube test cases: (a)–(c) POD-BPNN; (d)–(f) PiTPOD-BPNN.",
+      "caption_bbox": [
+        100.52899932861328,
+        320.340087890625,
+        494.7440490722656,
+        334.4571533203125
+      ],
+      "bbox": [
+        53.5,
+        52.5,
+        541.8,
+        336.0
+      ],
+      "file": "figure-10-p011.png",
+      "status": "verified",
+      "method": "manual-bbox",
+      "reason": "重提后对照第11页：(a)-(f) 六子图预测与绝对误差、子图标题、图例与总图注完整",
+      "dpi": 200,
+      "sha256": "b69806f37353bb9bd95a3a1389d991cbd38692bbe112c946e8593425aa6ac87a",
+      "width": 1357,
+      "height": 789,
+      "review": {
+        "note": "重提后对照第11页：(a)-(f) 六子图预测与绝对误差、子图标题、图例与总图注完整",
+        "sha256": "b69806f37353bb9bd95a3a1389d991cbd38692bbe112c946e8593425aa6ac87a",
+        "pdf_sha256": "3b6ad57ac4a445694d863be182e1d9138e0871e720d863ac21ef5dc40eb2690e",
+        "page": 11,
+        "bbox": [
+          53.5,
+          52.5,
+          541.8,
+          336.0
+        ]
+      }
+    },
+    {
+      "id": "figure-11-p011",
+      "kind": "figure",
+      "number": "11",
+      "page": 11,
+      "caption": "Fig. 11. Distribution of the Sobol-sampled operating conditions and the FCM-\nselected test conditions in the OSW parameter space.",
+      "caption_bbox": [
+        306.60400390625,
+        498.9320983886719,
+        557.6902465820312,
+        522.6131591796875
+      ],
+      "bbox": [
+        305.0,
+        345.7,
+        561.0,
+        525.0
+      ],
+      "file": "figure-11-p011.png",
+      "status": "verified",
+      "method": "manual-bbox",
+      "reason": "重提后对照第11页：三维参数空间散点、Ma/D/ER 轴与星标记标注、图注完整，无 Fig 10 混入",
+      "dpi": 200,
+      "sha256": "5f4dda42c4fc5d2b2fae81a80b65caf973ee6f476bb54233101aa36a5ba054f8",
+      "width": 712,
+      "height": 499,
+      "review": {
+        "note": "重提后对照第11页：三维参数空间散点、Ma/D/ER 轴与星标记标注、图注完整，无 Fig 10 混入",
+        "sha256": "5f4dda42c4fc5d2b2fae81a80b65caf973ee6f476bb54233101aa36a5ba054f8",
+        "pdf_sha256": "3b6ad57ac4a445694d863be182e1d9138e0871e720d863ac21ef5dc40eb2690e",
+        "page": 11,
+        "bbox": [
+          305.0,
+          345.7,
+          561.0,
+          525.0
+        ]
+      }
+    },
+    {
+      "id": "figure-12-p012",
+      "kind": "figure",
+      "number": "12",
+      "page": 12,
+      "caption": "Fig. 12. Comparison of Mach number statistical characteristics before and after the feature anchor alignment transformation for the non-reacting OSW case.",
+      "caption_bbox": [
+        42.72999954223633,
+        367.0740966796875,
+        552.5490112304688,
+        381.191162109375
+      ],
+      "bbox": [
+        40.0,
+        51.9,
+        556.0,
+        383.0
+      ],
+      "file": "figure-12-p012.png",
+      "status": "verified",
+      "method": "manual-bbox",
+      "reason": "重提后对照第12页：(a)-(d) 系综平均云图与出口剖面对比、色标、子图标题与图注完整",
+      "dpi": 200,
+      "sha256": "d3ad2b4c8cd9a9dea466fc9eecd9adceaff50483031adaaae084fe612ad54c3d",
+      "width": 1434,
+      "height": 920,
+      "review": {
+        "note": "重提后对照第12页：(a)-(d) 系综平均云图与出口剖面对比、色标、子图标题与图注完整",
+        "sha256": "d3ad2b4c8cd9a9dea466fc9eecd9adceaff50483031adaaae084fe612ad54c3d",
+        "pdf_sha256": "3b6ad57ac4a445694d863be182e1d9138e0871e720d863ac21ef5dc40eb2690e",
+        "page": 12,
+        "bbox": [
+          40.0,
+          51.9,
+          556.0,
+          383.0
+        ]
+      }
+    },
+    {
+      "id": "figure-13-p012",
+      "kind": "figure",
+      "number": "13",
+      "page": 12,
+      "caption": "Fig. 13. Comparison of POD modal energy distributions for the non-reacting \nOSW problem before and after feature anchor alignment. The modal energy \nratios are plotted on a logarithmic scale, and the cumulative energy fractions \nare shown on the right vertical axis.",
+      "caption_bbox": [
+        306.60400390625,
+        558.1961059570312,
+        561.0055541992188,
+        601.0061645507812
+      ],
+      "bbox": [
+        305.0,
+        393.2,
+        563.0,
+        603.0
+      ],
+      "file": "figure-13-p012.png",
+      "status": "verified",
+      "method": "manual-bbox",
+      "reason": "重提后对照第12页：双纵轴能量谱、四曲线图例、横轴与图注完整",
+      "dpi": 200,
+      "sha256": "4b5deb71dec69902bc75d983fbad349354492a7d0d6e14c2436fad958beff03e",
+      "width": 717,
+      "height": 583,
+      "review": {
+        "note": "重提后对照第12页：双纵轴能量谱、四曲线图例、横轴与图注完整",
+        "sha256": "4b5deb71dec69902bc75d983fbad349354492a7d0d6e14c2436fad958beff03e",
+        "pdf_sha256": "3b6ad57ac4a445694d863be182e1d9138e0871e720d863ac21ef5dc40eb2690e",
+        "page": 12,
+        "bbox": [
+          305.0,
+          393.2,
+          563.0,
+          603.0
+        ]
+      }
+    },
+    {
+      "id": "table-5-p013",
+      "kind": "table",
+      "number": "5",
+      "page": 13,
+      "caption": "Table 5\nEvaluation metrics of flow field reconstruction for different reduced-order \nprediction models on the non-reacting OSW test cases.\n Model\nCase ID\nPSNR (dB)\nSSIM\nMAE\n𝑅2-score\nRelative 𝐿2 error",
+      "caption_bbox": [
+        306.60400390625,
+        49.36408615112305,
+        561.0055541992188,
+        105.43616485595703
+      ],
+      "bbox": [
+        305.0,
+        47.0,
+        563.0,
+        155.8
+      ],
+      "file": "table-5-p013.png",
+      "status": "verified",
+      "method": "manual-bbox",
+      "reason": "重提后对照第13页：Table 5 图注、表头与两模型各3工况五指标全部行完整",
+      "dpi": 200,
+      "sha256": "5104cc4ee61085def047cabec7a063f373940d8c426c898b7c0f39b159db3e86",
+      "width": 717,
+      "height": 303,
+      "review": {
+        "note": "重提后对照第13页：Table 5 图注、表头与两模型各3工况五指标全部行完整",
+        "sha256": "5104cc4ee61085def047cabec7a063f373940d8c426c898b7c0f39b159db3e86",
+        "pdf_sha256": "3b6ad57ac4a445694d863be182e1d9138e0871e720d863ac21ef5dc40eb2690e",
+        "page": 13,
+        "bbox": [
+          305.0,
+          47.0,
+          563.0,
+          155.8
+        ]
+      }
+    },
+    {
+      "id": "figure-14-p014",
+      "kind": "figure",
+      "number": "14",
+      "page": 14,
+      "caption": "Fig. 14. Mach number predictions and absolute error distributions for the non-reacting OSW test case with Ma∞= 7.9, 𝜃= 32.2◦, and ER = 0.8.",
+      "caption_bbox": [
+        64.57599639892578,
+        370.9220886230469,
+        530.7014770507812,
+        385.1455383300781
+      ],
+      "bbox": [
+        62.0,
+        52.0,
+        534.0,
+        387.0
+      ],
+      "file": "figure-14-p014.png",
+      "status": "verified",
+      "method": "manual-bbox",
+      "reason": "重提后对照第14页：(a)-(d) 马赫数预测与绝对误差云图、色标、子图标题与图注完整",
+      "dpi": 200,
+      "sha256": "72c97eaad252bc426832261b4cfed00f4f935f10e741e4a03a122ed9d0ac979d",
+      "width": 1312,
+      "height": 931,
+      "review": {
+        "note": "重提后对照第14页：(a)-(d) 马赫数预测与绝对误差云图、色标、子图标题与图注完整",
+        "sha256": "72c97eaad252bc426832261b4cfed00f4f935f10e741e4a03a122ed9d0ac979d",
+        "pdf_sha256": "3b6ad57ac4a445694d863be182e1d9138e0871e720d863ac21ef5dc40eb2690e",
+        "page": 14,
+        "bbox": [
+          62.0,
+          52.0,
+          534.0,
+          387.0
+        ]
+      }
+    },
+    {
+      "id": "figure-15-p015",
+      "kind": "figure",
+      "number": "15",
+      "page": 15,
+      "caption": "Fig. 15. Mach number distributions at the outlet cross-section predicted by \ndifferent dimensionality reduction models.",
+      "caption_bbox": [
+        37.58700180053711,
+        535.5020751953125,
+        291.9885559082031,
+        559.1831665039062
+      ],
+      "bbox": [
+        36.0,
+        52.5,
+        294.0,
+        561.0
+      ],
+      "file": "figure-15-p015.png",
+      "status": "verified",
+      "method": "manual-bbox",
+      "reason": "重提后对照第15页：(a)-(c) 出口马赫数剖面、CFD/POD/PiTPOD 图例、坐标轴与图注完整",
+      "dpi": 200,
+      "sha256": "27c6ff3459a92a067971d340688a29c9411e2c3000d080dba0e76654faa878f4",
+      "width": 717,
+      "height": 1414,
+      "review": {
+        "note": "重提后对照第15页：(a)-(c) 出口马赫数剖面、CFD/POD/PiTPOD 图例、坐标轴与图注完整",
+        "sha256": "27c6ff3459a92a067971d340688a29c9411e2c3000d080dba0e76654faa878f4",
+        "pdf_sha256": "3b6ad57ac4a445694d863be182e1d9138e0871e720d863ac21ef5dc40eb2690e",
+        "page": 15,
+        "bbox": [
+          36.0,
+          52.5,
+          294.0,
+          561.0
+        ]
+      }
+    },
+    {
+      "id": "figure-16-p016",
+      "kind": "figure",
+      "number": "16",
+      "page": 16,
+      "caption": "Fig. 16. Comparison of flow-field statistical characteristics before and after the exit position anchor alignment transformation.",
+      "caption_bbox": [
+        91.73100280761719,
+        362.7630920410156,
+        503.5492858886719,
+        376.8801574707031
+      ],
+      "bbox": [
+        82.6,
+        52.5,
+        512.7,
+        379.0
+      ],
+      "file": "figure-16-p016.png",
+      "status": "verified",
+      "method": "manual-bbox",
+      "reason": "重提后对照第16页：(a)-(d) 对齐前后系综平均与出口剖面、色标、子图标题与图注完整",
+      "dpi": 200,
+      "sha256": "3146c79a27be76f82cfc190dd306e31086857469b1a8634428408efac85ebadf",
+      "width": 1196,
+      "height": 908,
+      "review": {
+        "note": "重提后对照第16页：(a)-(d) 对齐前后系综平均与出口剖面、色标、子图标题与图注完整",
+        "sha256": "3146c79a27be76f82cfc190dd306e31086857469b1a8634428408efac85ebadf",
+        "pdf_sha256": "3b6ad57ac4a445694d863be182e1d9138e0871e720d863ac21ef5dc40eb2690e",
+        "page": 16,
+        "bbox": [
+          82.6,
+          52.5,
+          512.7,
+          379.0
+        ]
+      }
+    },
+    {
+      "id": "figure-17-p017",
+      "kind": "figure",
+      "number": "17",
+      "page": 17,
+      "caption": "Fig. 17. Comparison of modal energy distributions before and after PiTPOD \nalignment: (a) modal energy spectra and cumulative energy fractions; (b) non-\ncumulative modal energy spectra plotted on a semilogy scale.",
+      "caption_bbox": [
+        37.58700180053711,
+        431.88409423828125,
+        291.9885559082031,
+        465.129150390625
+      ],
+      "bbox": [
+        36.0,
+        53.4,
+        294.0,
+        467.0
+      ],
+      "file": "figure-17-p017.png",
+      "status": "verified",
+      "method": "manual-bbox",
+      "reason": "重提后对照第17页：(a) 含局部放大 inset 与双纵轴、(b) semilogy 能量谱、子图标题与图注完整",
+      "dpi": 200,
+      "sha256": "da86dc881aa4e515b1a5fde3050ba7e12709903b0cfe71214d079ec1e93b7a80",
+      "width": 717,
+      "height": 1150,
+      "review": {
+        "note": "重提后对照第17页：(a) 含局部放大 inset 与双纵轴、(b) semilogy 能量谱、子图标题与图注完整",
+        "sha256": "da86dc881aa4e515b1a5fde3050ba7e12709903b0cfe71214d079ec1e93b7a80",
+        "pdf_sha256": "3b6ad57ac4a445694d863be182e1d9138e0871e720d863ac21ef5dc40eb2690e",
+        "page": 17,
+        "bbox": [
+          36.0,
+          53.4,
+          294.0,
+          467.0
+        ]
+      }
+    },
+    {
+      "id": "figure-18-p018",
+      "kind": "figure",
+      "number": "18",
+      "page": 18,
+      "caption": "Fig. 18. Mach number predictions and absolute error distributions for Case 1 based on different reduced-order modeling (ROM) approaches. In each subfigure, \nthe upper panel shows the predicted Mach number field, and the lower panel shows the corresponding absolute error distribution relative to the CFD reference \nsolution.",
+      "caption_bbox": [
+        37.58700180053711,
+        618.5100708007812,
+        561.0055541992188,
+        650.613037109375
+      ],
+      "bbox": [
+        36.0,
+        52.5,
+        563.0,
+        653.0
+      ],
+      "file": "figure-18-p018.png",
+      "status": "verified",
+      "method": "manual-bbox",
+      "reason": "重提后对照第18页：Case 1 四模型预测/误差八面板、(a)-(d) 子图标题、色标与图注完整",
+      "dpi": 200,
+      "sha256": "acc708fc2714ed4fc97009f465a822e549902a352ce33fe57f2776f2443f4ad4",
+      "width": 1464,
+      "height": 1669,
+      "review": {
+        "note": "重提后对照第18页：Case 1 四模型预测/误差八面板、(a)-(d) 子图标题、色标与图注完整",
+        "sha256": "acc708fc2714ed4fc97009f465a822e549902a352ce33fe57f2776f2443f4ad4",
+        "pdf_sha256": "3b6ad57ac4a445694d863be182e1d9138e0871e720d863ac21ef5dc40eb2690e",
+        "page": 18,
+        "bbox": [
+          36.0,
+          52.5,
+          563.0,
+          653.0
+        ]
+      }
+    },
+    {
+      "id": "figure-19-p019",
+      "kind": "figure",
+      "number": "19",
+      "page": 19,
+      "caption": "Fig. 19. Mach number predictions and absolute error distributions for Case 2 based on different reduced-order modeling (ROM) approaches. In each subfigure, \nthe upper panel shows the predicted Mach number field, and the lower panel shows the corresponding absolute error distribution relative to the CFD reference \nsolution.",
+      "caption_bbox": [
+        37.58700180053711,
+        618.5100708007812,
+        561.0055541992188,
+        650.613037109375
+      ],
+      "bbox": [
+        36.0,
+        52.5,
+        563.0,
+        653.0
+      ],
+      "file": "figure-19-p019.png",
+      "status": "verified",
+      "method": "manual-bbox",
+      "reason": "重提后对照第19页：Case 2 四模型预测/误差八面板、子图标题、色标与图注完整",
+      "dpi": 200,
+      "sha256": "ea157293a80d908406016186f311cdb3ccc00b4d4c0ebab2296df7fb92182b8d",
+      "width": 1464,
+      "height": 1669,
+      "review": {
+        "note": "重提后对照第19页：Case 2 四模型预测/误差八面板、子图标题、色标与图注完整",
+        "sha256": "ea157293a80d908406016186f311cdb3ccc00b4d4c0ebab2296df7fb92182b8d",
+        "pdf_sha256": "3b6ad57ac4a445694d863be182e1d9138e0871e720d863ac21ef5dc40eb2690e",
+        "page": 19,
+        "bbox": [
+          36.0,
+          52.5,
+          563.0,
+          653.0
+        ]
+      }
+    },
+    {
+      "id": "figure-20-p020",
+      "kind": "figure",
+      "number": "20",
+      "page": 20,
+      "caption": "Fig. 20. Mach number predictions and absolute error distributions for Case 3 based on different reduced-order modeling (ROM) approaches. In each subfigure, \nthe upper panel shows the predicted Mach number field, and the lower panel shows the corresponding absolute error distribution relative to the CFD reference \nsolution.",
+      "caption_bbox": [
+        37.58700180053711,
+        661.9500732421875,
+        561.0055541992188,
+        694.0530395507812
+      ],
+      "bbox": [
+        36.0,
+        95.9,
+        563.0,
+        696.0
+      ],
+      "file": "figure-20-p020.png",
+      "status": "verified",
+      "method": "manual-bbox",
+      "reason": "重提后对照第20页：Case 3 四模型预测/误差八面板、子图标题、色标与图注完整",
+      "dpi": 200,
+      "sha256": "1c1e5ee7f926790291f5566a1765d9535b504978ecc7f193188d9be70b338609",
+      "width": 1464,
+      "height": 1668,
+      "review": {
+        "note": "重提后对照第20页：Case 3 四模型预测/误差八面板、子图标题、色标与图注完整",
+        "sha256": "1c1e5ee7f926790291f5566a1765d9535b504978ecc7f193188d9be70b338609",
+        "pdf_sha256": "3b6ad57ac4a445694d863be182e1d9138e0871e720d863ac21ef5dc40eb2690e",
+        "page": 20,
+        "bbox": [
+          36.0,
+          95.9,
+          563.0,
+          696.0
+        ]
+      }
+    },
+    {
+      "id": "figure-21-p021",
+      "kind": "figure",
+      "number": "21",
+      "page": 21,
+      "caption": "Fig. 21. Mach number distributions at the outlet cross-section predicted by \ndifferent dimensionality reduction models.",
+      "caption_bbox": [
+        37.58700180053711,
+        635.1190795898438,
+        291.9885559082031,
+        658.8001708984375
+      ],
+      "bbox": [
+        36.0,
+        73.7,
+        294.0,
+        661.0
+      ],
+      "file": "figure-21-p021.png",
+      "status": "verified",
+      "method": "manual-bbox",
+      "reason": "重提后对照第21页：(a)-(c) 出口剖面含放大 inset、四模型图例、坐标轴与图注完整",
+      "dpi": 200,
+      "sha256": "4b902774fd2c38cb8a6cb0263bf6736a47414446aa11b1e6092901b77de4ffb8",
+      "width": 717,
+      "height": 1633,
+      "review": {
+        "note": "重提后对照第21页：(a)-(c) 出口剖面含放大 inset、四模型图例、坐标轴与图注完整",
+        "sha256": "4b902774fd2c38cb8a6cb0263bf6736a47414446aa11b1e6092901b77de4ffb8",
+        "pdf_sha256": "3b6ad57ac4a445694d863be182e1d9138e0871e720d863ac21ef5dc40eb2690e",
+        "page": 21,
+        "bbox": [
+          36.0,
+          73.7,
+          294.0,
+          661.0
+        ]
+      }
+    },
+    {
+      "id": "table-6-p021",
+      "kind": "table",
+      "number": "6",
+      "page": 21,
+      "caption": "Table 6\nEvaluation metrics of flow field reconstruction for different reduced-order \nprediction models on the test set.\n Model\nCase ID PSNR (dB) SSIM\nMAE\n𝑅2-score Relative 𝐿2 error",
+      "caption_bbox": [
+        306.60400390625,
+        49.36408615112305,
+        561.0055541992188,
+        105.36713409423828
+      ],
+      "bbox": [
+        305.0,
+        47.0,
+        563.0,
+        213.8
+      ],
+      "file": "table-6-p021.png",
+      "status": "verified",
+      "method": "manual-bbox",
+      "reason": "重提后对照第21页：Table 6 图注、表头与四模型各3工况共12行五指标完整",
+      "dpi": 200,
+      "sha256": "2047fde570584850bbe427613f5705997dfce11777f843d379e178f12004dc4c",
+      "width": 717,
+      "height": 464,
+      "review": {
+        "note": "重提后对照第21页：Table 6 图注、表头与四模型各3工况共12行五指标完整",
+        "sha256": "2047fde570584850bbe427613f5705997dfce11777f843d379e178f12004dc4c",
+        "pdf_sha256": "3b6ad57ac4a445694d863be182e1d9138e0871e720d863ac21ef5dc40eb2690e",
+        "page": 21,
+        "bbox": [
+          305.0,
+          47.0,
+          563.0,
+          213.8
+        ]
+      }
+    },
+    {
+      "id": "figure-22-p022",
+      "kind": "figure",
+      "number": "22",
+      "page": 22,
+      "caption": "Fig. 22. Uncertainty quantification and reliability analysis of predicted results.",
+      "caption_bbox": [
+        169.05099487304688,
+        185.01112365722656,
+        426.22747802734375,
+        199.128173828125
+      ],
+      "bbox": [
+        48.2,
+        52.5,
+        547.2,
+        201.0
+      ],
+      "file": "figure-22-p022.png",
+      "status": "verified",
+      "method": "manual-bbox",
+      "reason": "重提后对照第22页：(a)-(c) 三工况 95% 置信带与均值剖面、放大 inset、图例与图注完整",
+      "dpi": 200,
+      "sha256": "36898554b2d91a9a46497a437b3f52fc2205294e100d6f1ef33a0cbab067be7d",
+      "width": 1387,
+      "height": 414,
+      "review": {
+        "note": "重提后对照第22页：(a)-(c) 三工况 95% 置信带与均值剖面、放大 inset、图例与图注完整",
+        "sha256": "36898554b2d91a9a46497a437b3f52fc2205294e100d6f1ef33a0cbab067be7d",
+        "pdf_sha256": "3b6ad57ac4a445694d863be182e1d9138e0871e720d863ac21ef5dc40eb2690e",
+        "page": 22,
+        "bbox": [
+          48.2,
+          52.5,
+          547.2,
+          201.0
+        ]
+      }
+    },
+    {
+      "id": "table-7-p022",
+      "kind": "table",
+      "number": "7",
+      "page": 22,
+      "caption": "Table 7\nComparison of network architecture parameters and computational efficiency for different models.\n Model\nCase ID\nNetwork size\nOffline time (s)\nOnline time (s)\nSpeedup ratio",
+      "caption_bbox": [
+        89.59700012207031,
+        207.78907775878906,
+        504.46356201171875,
+        254.297119140625
+      ],
+      "bbox": [
+        85.0,
+        203.0,
+        510.0,
+        393.0
+      ],
+      "file": "table-7-p022.png",
+      "status": "verified",
+      "method": "manual-bbox",
+      "reason": "已对照第22页：Table 7 图注、表头与5模型×3工况共15行数据完整，含加粗加速比，无相邻正文污染",
+      "dpi": 200,
+      "sha256": "73f591eb6fa52cb6832c85b280e6885a66349657717b4eb1cb9f899653d8d92d",
+      "width": 1181,
+      "height": 529,
+      "review": {
+        "note": "已对照第22页：Table 7 图注、表头与5模型×3工况共15行数据完整，含加粗加速比，无相邻正文污染",
+        "sha256": "73f591eb6fa52cb6832c85b280e6885a66349657717b4eb1cb9f899653d8d92d",
+        "pdf_sha256": "3b6ad57ac4a445694d863be182e1d9138e0871e720d863ac21ef5dc40eb2690e",
+        "page": 22,
+        "bbox": [
+          85.0,
+          203.0,
+          510.0,
+          393.0
+        ]
+      }
+    },
+    {
+      "id": "table-8-p022",
+      "kind": "table",
+      "number": "8",
+      "page": 22,
+      "caption": "Table 8\nQuantitative reconstruction errors for Case 4 obtained by different reduced-\norder prediction models.\n Model\nPSNR (dB)\nSSIM\nMAE\n𝑅2-score\nRelative 𝐿2 error \n POD-BPNN\n25.1831\n0.9680\n0.1239\n0.9789\n0.0667\n \n LLE-BPNN\n16.8701\n0.9592\n0.3714\n0.8570\n0.1736\n \n POD-LLE-BPNN\n26.0175\n0.9784\n0.0900\n0.9826\n0.0605\n \n PiTPOD-BPNN\n28.2077\n0.9815\n0.1075\n0.9889\n0.0484",
+      "caption_bbox": [
+        306.60400390625,
+        398.1250915527344,
+        557.688232421875,
+        479.8321533203125
+      ],
+      "bbox": [
+        305.0,
+        396.0,
+        563.0,
+        484.1
+      ],
+      "file": "table-8-p022.png",
+      "status": "verified",
+      "method": "manual-bbox",
+      "reason": "重提后对照第22页：Table 8 图注、表头与四模型五指标全部行完整",
+      "dpi": 200,
+      "sha256": "814da689bbe48785d6f7ddaade6872dd40a83cf54348cfe8611054d7122eb1c5",
+      "width": 717,
+      "height": 245,
+      "review": {
+        "note": "重提后对照第22页：Table 8 图注、表头与四模型五指标全部行完整",
+        "sha256": "814da689bbe48785d6f7ddaade6872dd40a83cf54348cfe8611054d7122eb1c5",
+        "pdf_sha256": "3b6ad57ac4a445694d863be182e1d9138e0871e720d863ac21ef5dc40eb2690e",
+        "page": 22,
+        "bbox": [
+          305.0,
+          396.0,
+          563.0,
+          484.1
+        ]
+      }
+    },
+    {
+      "id": "figure-23-p023",
+      "kind": "figure",
+      "number": "23",
+      "page": 23,
+      "caption": "Fig. 23. Mach number predictions and absolute error distributions for Case 4 based on different reduced-order modeling (ROM) approaches. In each subfigure, \nthe upper panel shows the predicted Mach number field, and the lower panel shows the corresponding absolute error distribution relative to the CFD reference \nsolution.",
+      "caption_bbox": [
+        37.58700180053711,
+        618.5111083984375,
+        561.0055541992188,
+        650.6140747070312
+      ],
+      "bbox": [
+        36.0,
+        52.5,
+        563.0,
+        653.0
+      ],
+      "file": "figure-23-p023.png",
+      "status": "verified",
+      "method": "manual-bbox",
+      "reason": "重提后对照第23页：Case 4 四模型预测/误差八面板、(a)-(d) 子图标题、色标与图注完整",
+      "dpi": 200,
+      "sha256": "5be60a7e98512c9c7031aeab7dee0cd4a870621726c1491837b4829fc6bc2f8b",
+      "width": 1464,
+      "height": 1669,
+      "review": {
+        "note": "重提后对照第23页：Case 4 四模型预测/误差八面板、(a)-(d) 子图标题、色标与图注完整",
+        "sha256": "5be60a7e98512c9c7031aeab7dee0cd4a870621726c1491837b4829fc6bc2f8b",
+        "pdf_sha256": "3b6ad57ac4a445694d863be182e1d9138e0871e720d863ac21ef5dc40eb2690e",
+        "page": 23,
+        "bbox": [
+          36.0,
+          52.5,
+          563.0,
+          653.0
+        ]
+      }
+    },
+    {
+      "id": "figure-24-p023",
+      "kind": "figure",
+      "number": "24",
+      "page": 23,
+      "caption": "Fig. 24 further compares the Mach number profiles extracted from \nthe outlet section, where the black solid lines denote the CFD reference \nresults. The LLE-BPNN model shows relatively large deviations near \nthe ODW front, and non-physical negative Mach number values appear \nin the predicted profile. The POD-BPNN model captures the overall \nvariation trend, but noticeable oscillatory errors are observed in the",
+      "caption_bbox": [
+        306.60400390625,
+        678.8640747070312,
+        561.0055541992188,
+        742.8201293945312
+      ],
+      "bbox": null,
+      "file": null,
+      "status": "excluded",
+      "method": "caption",
+      "reason": "核对第23页原页：本页仅含 Fig 23 四个子图及其图注；Fig. 24 字样仅为右栏正文引用，真实 Fig 24 图像与图注在第24页（已登记 figure-24-p024），本项为正文误检",
+      "review": {
+        "note": "核对第23页原页：本页仅含 Fig 23 四个子图及其图注；Fig. 24 字样仅为右栏正文引用，真实 Fig 24 图像与图注在第24页（已登记 figure-24-p024），本项为正文误检",
+        "sha256": null,
+        "pdf_sha256": "3b6ad57ac4a445694d863be182e1d9138e0871e720d863ac21ef5dc40eb2690e",
+        "page": 23,
+        "bbox": null
+      }
+    },
+    {
+      "id": "table-9-p024",
+      "kind": "table",
+      "number": "9",
+      "page": 24,
+      "caption": "Table 9\nComparison of triple-point position predictions and feature-position errors for \nCase 4 using different models.\n Model\nTriple-point coordinate (mm)\n𝐸pos\n \n Real (CFD)\n(7.1, 1.1487)\n–\n \n POD-BPNN\n(7.65, 1.3016)\n7.94%  \n LLE-BPNN\n(8.4, 1.3526)\n18.30% \n POD-LLE-BPNN\n(8.35, 1.3526)\n17.61% \n PiTPOD-BPNN\n(7.3, 1.3525)\n3.97%",
+      "caption_bbox": [
+        37.58700180053711,
+        49.36408615112305,
+        291.9885559082031,
+        139.7081298828125
+      ],
+      "bbox": [
+        33.0,
+        44.0,
+        297.0,
+        145.0
+      ],
+      "file": "table-9-p024.png",
+      "status": "verified",
+      "method": "manual-bbox",
+      "reason": "已对照第24页：Table 9 图注、表头与5行数据（CFD参考及4模型三波点坐标与E_pos）完整，无相邻正文污染",
+      "dpi": 200,
+      "sha256": "df74942b9af370c8c985ccc9c4287e4ca03f710a0e418f64abf426cfa4d247e5",
+      "width": 734,
+      "height": 281,
+      "review": {
+        "note": "已对照第24页：Table 9 图注、表头与5行数据（CFD参考及4模型三波点坐标与E_pos）完整，无相邻正文污染",
+        "sha256": "df74942b9af370c8c985ccc9c4287e4ca03f710a0e418f64abf426cfa4d247e5",
+        "pdf_sha256": "3b6ad57ac4a445694d863be182e1d9138e0871e720d863ac21ef5dc40eb2690e",
+        "page": 24,
+        "bbox": [
+          33.0,
+          44.0,
+          297.0,
+          145.0
+        ]
+      }
+    },
+    {
+      "id": "figure-24-p024",
+      "kind": "figure",
+      "number": "24",
+      "page": 24,
+      "caption": "Fig. 24. Comparison of Mach number profiles at the outlet section for Case 4 \nwith an abrupt induction structure.",
+      "caption_bbox": [
+        306.60400390625,
+        216.0291290283203,
+        561.0055541992188,
+        239.71014404296875
+      ],
+      "bbox": [
+        305.0,
+        52.5,
+        563.0,
+        242.0
+      ],
+      "file": "figure-24-p024.png",
+      "status": "verified",
+      "method": "manual-bbox",
+      "reason": "重提后对照第24页：Case 4 出口剖面五模型曲线、图例、坐标轴与图注完整",
+      "dpi": 200,
+      "sha256": "c7303bc9b21aa92f16d39859d28b527650e5ddbc4864a4b2b2cb47a783515d53",
+      "width": 717,
+      "height": 528,
+      "review": {
+        "note": "重提后对照第24页：Case 4 出口剖面五模型曲线、图例、坐标轴与图注完整",
+        "sha256": "c7303bc9b21aa92f16d39859d28b527650e5ddbc4864a4b2b2cb47a783515d53",
+        "pdf_sha256": "3b6ad57ac4a445694d863be182e1d9138e0871e720d863ac21ef5dc40eb2690e",
+        "page": 24,
+        "bbox": [
+          305.0,
+          52.5,
+          563.0,
+          242.0
+        ]
+      }
+    }
+  ]
+}
